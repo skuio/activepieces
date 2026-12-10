@@ -2008,6 +2008,9 @@
       "@activepieces/piece-flipando": [
         "packages/pieces/community/flipando/src/index.ts"
       ],
+      "@activepieces/piece-sku-io": [
+        "packages/pieces/community/sku-io/src/index.ts"
+      ],
       "@activepieces/piece-skyprep": [
         "packages/pieces/community/skyprep/src/index.ts"
       ],
